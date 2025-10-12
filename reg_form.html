@@ -1,0 +1,66 @@
+<html>
+<head>
+<title>Reg Form</title>
+</head>
+<body>
+<form method="post" action="#">
+<fieldset>
+<legend>Personal info</legend>
+<label for="name">name:</label><br>
+<input type="text" id="name" name="name" required placeholder="name..."/><br><br>
+ 
+<label for="ph">Ph:</label><br>
+<input type="tel" id="ph" name="ph" required placeholder="Ph..."/><br><br>
+
+<label for="age">age:</label><br>
+<input type="number" id="age" name="age" required min="10" max="65" /><br><br>
+
+<label for="email">email:</label><br>
+<input type="email" id="email" name="email" required placeholder="mail.." /><br><br>
+
+<label for="gender">Gender:</label>
+<select id="gender" name="gender">
+<option value="" >Select</option>
+<option value="male" selected>male</option>
+<option value="female">female</option>
+</select> 
+<br>
+
+<label for="math">Maths:</label><br>
+<input type="radio" name="maths" id="maths" value="interested" />
+<label for="yes">Yes</label><br>
+<input type="radio" name="maths" id="maths" value="not interested" />
+<label for="no">No</label><br>
+
+<br>
+ </fieldset>
+<textarea rows="3" cols="3">Any extra info</textarea><br>
+<input type="checkbox"/>
+<label for="T&C"/>Terms and Cond</label><br>
+<input type="submit" value="Submit" /><br>
+<input type="reset" value="Clear" /><br>
+</form><br>
+<button type="button" value="Show" onclick="disp()">Show</button>
+</body>
+<script>
+function disp(){
+	let name=document.getElementById("name").value;
+	let ph=document.getElementById("ph").value;
+	let email=document.getElementById("email").value;
+	let age=document.getElementById("age").value;
+	let gender=document.getElementById("gender").value;
+	let maths=document.getElementById("maths").value;
+
+	console.log("Name:",name);
+	console.log("Ph:",ph);
+	console.log("Email:",email);
+	console.log("Age:",age);
+	console.log("Gender:",gender);
+	console.log("Likes maths:",maths);
+
+	alert("Displayed data:"+name+" "+ph+" "+email+" "+age+" "+gender+" "+maths);
+
+
+} 
+</script>
+</html>
